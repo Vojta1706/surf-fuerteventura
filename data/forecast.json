@@ -1,79 +1,19 @@
 {
  "schema": 3,
- "updatedAt": "2026-12-04T20:01:00+00:00",
- "issued": "pá 4. 12. 17:00",
- "issuedRaw": "5 pm 4 Dec 2026",
+ "updatedAt": "2026-12-05T02:01:06+00:00",
+ "issued": "pá 4. 12. 23:00",
+ "issuedRaw": "11 pm 4 Dec 2026",
  "source": "surf-forecast.com, předpověď po 3 h pro body Majanicho, Bajo el Medio (Rocky Point) a Playa de Esquinzo; přílivy Corralejo a Cotillo",
  "sourceUrl": "https://www.surf-forecast.com/",
  "waterTemp": 22.2,
- "note": "Sobota 5. 12.: nejlíp Punta Blanca 07:28–14:18 (7/10; 0,9 m, vítr od břehu), dál Playa de Esquinzo 07:08–17:08 (6/10). Neděle 6. 12.: nejlíp Rocky Point 10:29–15:09 (3/10; 0,6 m, boční vítr ke břehu). Začátečníkům nejvíc sedne La Caleta (sobota 07:18–13:58, 7/10).",
- "noteEn": "Saturday: best is Punta Blanca 07:28–14:18 (7/10; 0.9 m, offshore wind), then Playa de Esquinzo 07:08–17:08 (6/10). Sunday: best is Rocky Point 10:29–15:09 (3/10; 0.6 m, cross-onshore wind). For beginners, La Caleta suits best (Saturday 07:18–13:58, 7/10).",
+ "note": "Sobota 5. 12.: nejlíp Punta Blanca 07:28–14:18 (7/10; 0,9 m, vítr od břehu), dál Playa de Esquinzo 07:08–17:08 (6/10). Neděle 6. 12.: nejlíp Rocky Point 13:59–15:09 (3/10; 0,6 m, boční vítr ke břehu). Pondělí 7. 12.: slabé, nejvýš Playa de Esquinzo 07:10–07:30 (3/10; 1,1 m, boční vítr od břehu). Začátečníkům nejvíc sedne La Caleta (sobota 07:18–13:58, 7/10).",
+ "noteEn": "Saturday: best is Punta Blanca 07:28–14:18 (7/10; 0.9 m, offshore wind), then Playa de Esquinzo 07:08–17:08 (6/10). Sunday: best is Rocky Point 13:59–15:09 (3/10; 0.6 m, cross-onshore wind). Monday: weak, at best Playa de Esquinzo 07:10–07:30 (3/10; 1.1 m, cross-offshore wind). For beginners, La Caleta suits best (Saturday 07:18–13:58, 7/10).",
  "points": {
   "majanicho": {
    "name": "Majanicho",
    "url": "https://www.surf-forecast.com/breaks/Majanicho/forecasts/latest",
    "tides": "corralejo",
    "slots": [
-    {
-     "d": "2026-12-04",
-     "t": "06:00",
-     "h": 1.3,
-     "sd": "WNW",
-     "p": 13,
-     "kj": 546,
-     "w": 15,
-     "wd": "E",
-     "sf": 2,
-     "ws": "cross"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "09:00",
-     "h": 1.3,
-     "sd": "WNW",
-     "p": 12,
-     "kj": 521,
-     "w": 10,
-     "wd": "E",
-     "sf": 2,
-     "ws": "cross"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "12:00",
-     "h": 1.3,
-     "sd": "WNW",
-     "p": 12,
-     "kj": 451,
-     "w": 15,
-     "wd": "ESE",
-     "sf": 3,
-     "ws": "cross-off"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "15:00",
-     "h": 1.3,
-     "sd": "WNW",
-     "p": 12,
-     "kj": 443,
-     "w": 15,
-     "wd": "SSW",
-     "sf": 3,
-     "ws": "off"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "18:00",
-     "h": 1.2,
-     "sd": "WNW",
-     "p": 12,
-     "kj": 378,
-     "w": 5,
-     "wd": "SSW",
-     "sf": 3,
-     "ws": "glassy"
-    },
     {
      "d": "2026-12-05",
      "t": "06:00",
@@ -119,7 +59,7 @@
      "kj": 200,
      "w": 25,
      "wd": "ESE",
-     "sf": 0,
+     "sf": 1,
      "ws": "cross-off"
     },
     {
@@ -129,8 +69,8 @@
      "sd": "NW",
      "p": 15,
      "kj": 335,
-     "w": 25,
-     "wd": "E",
+     "w": 20,
+     "wd": "ESE",
      "sf": 2,
      "ws": "cross-off"
     },
@@ -165,7 +105,7 @@
      "sd": "NW",
      "p": 13,
      "kj": 563,
-     "w": 20,
+     "w": 25,
      "wd": "E",
      "sf": 1,
      "ws": "cross"
@@ -176,7 +116,7 @@
      "h": 1.3,
      "sd": "NW",
      "p": 13,
-     "kj": 572,
+     "kj": 563,
      "w": 20,
      "wd": "ENE",
      "sf": 1,
@@ -193,6 +133,18 @@
      "wd": "NE",
      "sf": 0,
      "ws": "cross-on"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "06:00",
+     "h": 1.1,
+     "sd": "NW",
+     "p": 13,
+     "kj": 437,
+     "w": 25,
+     "wd": "NE",
+     "sf": 0,
+     "ws": "cross-on"
     }
    ]
   },
@@ -201,66 +153,6 @@
    "url": "https://www.surf-forecast.com/breaks/Rocky-Point_Bajodel-Medio/forecasts/latest",
    "tides": "corralejo",
    "slots": [
-    {
-     "d": "2026-12-04",
-     "t": "06:00",
-     "h": 0.2,
-     "sd": "NNW",
-     "p": 12,
-     "kj": 14,
-     "w": 15,
-     "wd": "E",
-     "sf": 0,
-     "ws": "cross-on"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "09:00",
-     "h": 0.2,
-     "sd": "NNW",
-     "p": 12,
-     "kj": 14,
-     "w": 10,
-     "wd": "E",
-     "sf": 0,
-     "ws": "cross-on"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "12:00",
-     "h": 0.3,
-     "sd": "NNW",
-     "p": 12,
-     "kj": 28,
-     "w": 15,
-     "wd": "ESE",
-     "sf": 0,
-     "ws": "cross"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "15:00",
-     "h": 0.3,
-     "sd": "NNW",
-     "p": 13,
-     "kj": 34,
-     "w": 20,
-     "wd": "S",
-     "sf": 0,
-     "ws": "cross-off"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "18:00",
-     "h": 0.3,
-     "sd": "NNW",
-     "p": 13,
-     "kj": 32,
-     "w": 10,
-     "wd": "S",
-     "sf": 0,
-     "ws": "cross-off"
-    },
     {
      "d": "2026-12-05",
      "t": "06:00",
@@ -288,10 +180,10 @@
     {
      "d": "2026-12-05",
      "t": "12:00",
-     "h": 0.7,
+     "h": 0.8,
      "sd": "SE",
      "p": 5,
-     "kj": 21,
+     "kj": 25,
      "w": 30,
      "wd": "SE",
      "sf": 0,
@@ -312,12 +204,12 @@
     {
      "d": "2026-12-05",
      "t": "18:00",
-     "h": 0.5,
+     "h": 0.4,
      "sd": "ESE",
      "p": 5,
-     "kj": 12,
+     "kj": 8,
      "w": 20,
-     "wd": "E",
+     "wd": "ESE",
      "sf": 0,
      "ws": "cross-on"
     },
@@ -352,7 +244,7 @@
      "sd": "NW",
      "p": 12,
      "kj": 126,
-     "w": 20,
+     "w": 25,
      "wd": "E",
      "sf": 0,
      "ws": "cross-on"
@@ -380,6 +272,18 @@
      "wd": "NE",
      "sf": 0,
      "ws": "on"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "06:00",
+     "h": 0.5,
+     "sd": "NW",
+     "p": 13,
+     "kj": 80,
+     "w": 25,
+     "wd": "NE",
+     "sf": 0,
+     "ws": "on"
     }
    ]
   },
@@ -388,66 +292,6 @@
    "url": "https://www.surf-forecast.com/breaks/Playade-Esquinzo_1/forecasts/latest",
    "tides": "cotillo",
    "slots": [
-    {
-     "d": "2026-12-04",
-     "t": "06:00",
-     "h": 1.4,
-     "sd": "WNW",
-     "p": 13,
-     "kj": 620,
-     "w": 10,
-     "wd": "E",
-     "sf": 3,
-     "ws": "off"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "09:00",
-     "h": 1.4,
-     "sd": "WNW",
-     "p": 12,
-     "kj": 582,
-     "w": 10,
-     "wd": "E",
-     "sf": 3,
-     "ws": "off"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "12:00",
-     "h": 1.3,
-     "sd": "WNW",
-     "p": 12,
-     "kj": 451,
-     "w": 10,
-     "wd": "ESE",
-     "sf": 3,
-     "ws": "cross-off"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "15:00",
-     "h": 1.3,
-     "sd": "WNW",
-     "p": 12,
-     "kj": 443,
-     "w": 15,
-     "wd": "SSW",
-     "sf": 2,
-     "ws": "cross"
-    },
-    {
-     "d": "2026-12-04",
-     "t": "18:00",
-     "h": 1.2,
-     "sd": "WNW",
-     "p": 12,
-     "kj": 378,
-     "w": 5,
-     "wd": "SSW",
-     "sf": 2,
-     "ws": "cross"
-    },
     {
      "d": "2026-12-05",
      "t": "06:00",
@@ -475,10 +319,10 @@
     {
      "d": "2026-12-05",
      "t": "12:00",
-     "h": 0.8,
+     "h": 0.9,
      "sd": "WNW",
      "p": 11,
-     "kj": 151,
+     "kj": 186,
      "w": 30,
      "wd": "SE",
      "sf": 0,
@@ -493,7 +337,7 @@
      "kj": 227,
      "w": 25,
      "wd": "ESE",
-     "sf": 0,
+     "sf": 1,
      "ws": "cross-off"
     },
     {
@@ -553,8 +397,8 @@
      "kj": 572,
      "w": 20,
      "wd": "ENE",
-     "sf": 2,
-     "ws": "cross-off"
+     "sf": 3,
+     "ws": "off"
     },
     {
      "d": "2026-12-06",
@@ -562,10 +406,22 @@
      "h": 1.3,
      "sd": "NW",
      "p": 13,
-     "kj": 600,
-     "w": 25,
+     "kj": 552,
+     "w": 20,
      "wd": "NE",
      "sf": 2,
+     "ws": "cross-off"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "06:00",
+     "h": 1.1,
+     "sd": "NW",
+     "p": 13,
+     "kj": 437,
+     "w": 20,
+     "wd": "ENE",
+     "sf": 1,
      "ws": "cross-off"
     }
    ]
@@ -573,30 +429,6 @@
  },
  "tides": {
   "corralejo": [
-   {
-    "d": "2026-12-04",
-    "t": "03:54",
-    "k": "L",
-    "m": 0.63
-   },
-   {
-    "d": "2026-12-04",
-    "t": "10:04",
-    "k": "H",
-    "m": 1.98
-   },
-   {
-    "d": "2026-12-04",
-    "t": "16:24",
-    "k": "L",
-    "m": 0.49
-   },
-   {
-    "d": "2026-12-04",
-    "t": "22:39",
-    "k": "H",
-    "m": 1.98
-   },
    {
     "d": "2026-12-05",
     "t": "04:48",
@@ -662,33 +494,33 @@
     "t": "18:21",
     "k": "L",
     "m": 0.38
+   },
+   {
+    "d": "2026-12-08",
+    "t": "00:37",
+    "k": "H",
+    "m": 2.19
+   },
+   {
+    "d": "2026-12-08",
+    "t": "06:48",
+    "k": "L",
+    "m": 0.33
+   },
+   {
+    "d": "2026-12-08",
+    "t": "12:58",
+    "k": "H",
+    "m": 2.06
+   },
+   {
+    "d": "2026-12-08",
+    "t": "18:55",
+    "k": "L",
+    "m": 0.36
    }
   ],
   "cotillo": [
-   {
-    "d": "2026-12-04",
-    "t": "03:53",
-    "k": "L",
-    "m": 0.62
-   },
-   {
-    "d": "2026-12-04",
-    "t": "10:04",
-    "k": "H",
-    "m": 1.94
-   },
-   {
-    "d": "2026-12-04",
-    "t": "16:23",
-    "k": "L",
-    "m": 0.48
-   },
-   {
-    "d": "2026-12-04",
-    "t": "22:38",
-    "k": "H",
-    "m": 1.94
-   },
    {
     "d": "2026-12-05",
     "t": "04:47",
@@ -754,6 +586,30 @@
     "t": "18:20",
     "k": "L",
     "m": 0.38
+   },
+   {
+    "d": "2026-12-08",
+    "t": "00:37",
+    "k": "H",
+    "m": 2.15
+   },
+   {
+    "d": "2026-12-08",
+    "t": "06:48",
+    "k": "L",
+    "m": 0.32
+   },
+   {
+    "d": "2026-12-08",
+    "t": "12:57",
+    "k": "H",
+    "m": 2.02
+   },
+   {
+    "d": "2026-12-08",
+    "t": "18:55",
+    "k": "L",
+    "m": 0.36
    }
   ]
  },
