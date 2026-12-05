@@ -1,13 +1,13 @@
 {
  "schema": 3,
- "updatedAt": "2026-12-05T13:50:55+00:00",
- "issued": "so 5. 12. 11:00",
- "issuedRaw": "11 am 5 Dec 2026",
+ "updatedAt": "2026-12-05T20:00:55+00:00",
+ "issued": "so 5. 12. 17:00",
+ "issuedRaw": "5 pm 5 Dec 2026",
  "source": "surf-forecast.com, předpověď po 3 h pro body Majanicho, Bajo el Medio (Rocky Point) a Playa de Esquinzo; přílivy Corralejo a Cotillo",
  "sourceUrl": "https://www.surf-forecast.com/",
  "waterTemp": 22.2,
- "note": "Sobota 5. 12.: nejlíp Punta Blanca 07:28–14:18 (7/10; 0,9 m, vítr od břehu), dál Playa de Esquinzo 07:08–17:08 (6/10). Neděle 6. 12.: nejlíp Rocky Point 13:59–15:09 (3/10; 0,6 m, boční vítr ke břehu). Pondělí 7. 12.: nejlíp Playa de Esquinzo 14:20–16:10 (7/10; 1,0 m, boční vítr od břehu). Začátečníkům nejvíc sedne La Caleta (sobota 07:18–14:08, 7/10).",
- "noteEn": "Saturday: best is Punta Blanca 07:28–14:18 (7/10; 0.9 m, offshore wind), then Playa de Esquinzo 07:08–17:08 (6/10). Sunday: best is Rocky Point 13:59–15:09 (3/10; 0.6 m, cross-onshore wind). Monday: best is Playa de Esquinzo 14:20–16:10 (7/10; 1.0 m, cross-offshore wind). For beginners, La Caleta suits best (Saturday 07:18–14:08, 7/10).",
+ "note": "Neděle 6. 12.: nejlíp Rocky Point 10:29–15:09 (3/10; 0,6 m, boční vítr ke břehu). Pondělí 7. 12.: nejlíp Playa de Esquinzo 14:20–16:10 (7/10; 1,0 m, boční vítr od břehu).",
+ "noteEn": "Sunday: best is Rocky Point 10:29–15:09 (3/10; 0.6 m, cross-onshore wind). Monday: best is Playa de Esquinzo 14:20–16:10 (7/10; 1.0 m, cross-offshore wind).",
  "points": {
   "majanicho": {
    "name": "Majanicho",
@@ -57,7 +57,7 @@
      "sd": "WNW",
      "p": 11,
      "kj": 223,
-     "w": 25,
+     "w": 20,
      "wd": "ESE",
      "sf": 1,
      "ws": "cross-off"
@@ -65,14 +65,14 @@
     {
      "d": "2026-12-05",
      "t": "18:00",
-     "h": 0.8,
+     "h": 0.9,
      "sd": "NW",
      "p": 15,
-     "kj": 335,
-     "w": 20,
+     "kj": 395,
+     "w": 15,
      "wd": "E",
-     "sf": 2,
-     "ws": "cross-off"
+     "sf": 1,
+     "ws": "cross"
     },
     {
      "d": "2026-12-06",
@@ -94,8 +94,8 @@
      "p": 13,
      "kj": 581,
      "w": 25,
-     "wd": "ENE",
-     "sf": 0,
+     "wd": "E",
+     "sf": 1,
      "ws": "cross"
     },
     {
@@ -105,8 +105,8 @@
      "sd": "NW",
      "p": 13,
      "kj": 563,
-     "w": 25,
-     "wd": "ENE",
+     "w": 20,
+     "wd": "E",
      "sf": 1,
      "ws": "cross"
     },
@@ -129,7 +129,7 @@
      "sd": "NW",
      "p": 13,
      "kj": 543,
-     "w": 20,
+     "w": 25,
      "wd": "ENE",
      "sf": 0,
      "ws": "cross-on"
@@ -177,8 +177,8 @@
      "sd": "NW",
      "p": 13,
      "kj": 320,
-     "w": 25,
-     "wd": "ENE",
+     "w": 20,
+     "wd": "NE",
      "sf": 0,
      "ws": "cross-on"
     },
@@ -244,7 +244,7 @@
      "sd": "SE",
      "p": 4,
      "kj": 13,
-     "w": 25,
+     "w": 20,
      "wd": "ESE",
      "sf": 0,
      "ws": "cross"
@@ -252,11 +252,11 @@
     {
      "d": "2026-12-05",
      "t": "18:00",
-     "h": 0.4,
+     "h": 0.3,
      "sd": "ESE",
      "p": 4,
-     "kj": 6,
-     "w": 20,
+     "kj": 4,
+     "w": 15,
      "wd": "E",
      "sf": 0,
      "ws": "cross-on"
@@ -269,7 +269,7 @@
      "p": 13,
      "kj": 142,
      "w": 25,
-     "wd": "ENE",
+     "wd": "E",
      "sf": 0,
      "ws": "cross-on"
     },
@@ -281,7 +281,7 @@
      "p": 13,
      "kj": 132,
      "w": 25,
-     "wd": "ENE",
+     "wd": "E",
      "sf": 0,
      "ws": "cross-on"
     },
@@ -292,8 +292,8 @@
      "sd": "NW",
      "p": 12,
      "kj": 126,
-     "w": 25,
-     "wd": "ENE",
+     "w": 20,
+     "wd": "E",
      "sf": 0,
      "ws": "cross-on"
     },
@@ -327,7 +327,7 @@
      "h": 0.5,
      "sd": "NW",
      "p": 13,
-     "kj": 82,
+     "kj": 80,
      "w": 25,
      "wd": "ENE",
      "sf": 0,
@@ -365,7 +365,7 @@
      "p": 12,
      "kj": 77,
      "w": 25,
-     "wd": "ENE",
+     "wd": "NE",
      "sf": 0,
      "ws": "on"
     },
@@ -431,7 +431,7 @@
      "sd": "WNW",
      "p": 11,
      "kj": 227,
-     "w": 25,
+     "w": 20,
      "wd": "ESE",
      "sf": 1,
      "ws": "cross-off"
@@ -443,7 +443,7 @@
      "sd": "NW",
      "p": 15,
      "kj": 375,
-     "w": 20,
+     "w": 15,
      "wd": "E",
      "sf": 3,
      "ws": "off"
@@ -479,8 +479,8 @@
      "sd": "NW",
      "p": 13,
      "kj": 629,
-     "w": 25,
-     "wd": "ENE",
+     "w": 20,
+     "wd": "E",
      "sf": 3,
      "ws": "off"
     },
@@ -552,7 +552,7 @@
      "p": 13,
      "kj": 320,
      "w": 25,
-     "wd": "ENE",
+     "wd": "NE",
      "sf": 1,
      "ws": "cross-off"
     },
