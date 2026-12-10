@@ -1,13 +1,13 @@
 {
  "schema": 3,
- "updatedAt": "2026-12-10T08:30:51+00:00",
- "issued": "čt 10. 12. 05:00",
- "issuedRaw": "5 am 10 Dec 2026",
+ "updatedAt": "2026-12-10T14:01:02+00:00",
+ "issued": "čt 10. 12. 11:00",
+ "issuedRaw": "11 am 10 Dec 2026",
  "source": "surf-forecast.com, předpověď po 3 h pro body Majanicho, Bajo el Medio (Rocky Point) a Playa de Esquinzo; přílivy Corralejo a Cotillo",
  "sourceUrl": "https://www.surf-forecast.com/",
  "waterTemp": 21.9,
- "note": "Čtvrtek 10. 12.: nejlíp Playa de Esquinzo 07:32–08:52 (6/10; 0,6 m, vítr od břehu). Pátek 11. 12.: nejlíp Playa de Esquinzo 17:12–18:22 (9/10; 1,0 m, vítr od břehu), dál Punta Blanca 17:02–18:12 (7/10). Sobota 12. 12.: nejlíp Playa de Esquinzo 11:23–18:23 (8/10; 0,6 m, vítr od břehu), dál Punta Blanca 12:03–18:23 (7/10). Začátečníkům nejvíc sedne Playa de Esquinzo (sobota 11:33–18:23, 8/10).",
- "noteEn": "Thursday: best is Playa de Esquinzo 07:32–08:52 (6/10; 0.6 m, offshore wind). Friday: best is Playa de Esquinzo 17:12–18:22 (9/10; 1.0 m, offshore wind), then Punta Blanca 17:02–18:12 (7/10). Saturday: best is Playa de Esquinzo 11:23–18:23 (8/10; 0.6 m, offshore wind), then Punta Blanca 12:03–18:23 (7/10). For beginners, Playa de Esquinzo suits best (Saturday 11:33–18:23, 8/10).",
+ "note": "Čtvrtek 10. 12.: slabé, nejvýš Rocky Point 14:22–16:12 (2/10; 0,5 m, boční vítr ke břehu). Pátek 11. 12.: nejlíp Playa de Esquinzo 17:12–18:22 (9/10; 1,0 m, vítr od břehu), dál Punta Blanca 17:02–18:12 (7/10). Sobota 12. 12.: nejlíp Playa de Esquinzo 11:23–18:23 (8/10; 0,6 m, vítr od břehu), dál Punta Blanca 11:53–16:13 (7/10). Začátečníkům nejvíc sedne Playa de Esquinzo (sobota 11:33–18:23, 8/10).",
+ "noteEn": "Thursday: weak, at best Rocky Point 14:22–16:12 (2/10; 0.5 m, cross-onshore wind). Friday: best is Playa de Esquinzo 17:12–18:22 (9/10; 1.0 m, offshore wind), then Punta Blanca 17:02–18:12 (7/10). Saturday: best is Playa de Esquinzo 11:23–18:23 (8/10; 0.6 m, offshore wind), then Punta Blanca 11:53–16:13 (7/10). For beginners, Playa de Esquinzo suits best (Saturday 11:33–18:23, 8/10).",
  "points": {
   "majanicho": {
    "name": "Majanicho",
@@ -42,9 +42,9 @@
      "d": "2026-12-10",
      "t": "12:00",
      "h": 0.9,
-     "sd": "NW",
+     "sd": "WNW",
      "p": 15,
-     "kj": 309,
+     "kj": 372,
      "w": 35,
      "wd": "ENE",
      "sf": 0,
@@ -68,7 +68,7 @@
      "h": 1.3,
      "sd": "WNW",
      "p": 14,
-     "kj": 701,
+     "kj": 691,
      "w": 35,
      "wd": "ENE",
      "sf": 0,
@@ -82,7 +82,7 @@
      "p": 13,
      "kj": 651,
      "w": 30,
-     "wd": "E",
+     "wd": "ENE",
      "sf": 0,
      "ws": "cross"
     },
@@ -107,8 +107,8 @@
      "kj": 431,
      "w": 25,
      "wd": "E",
-     "sf": 1,
-     "ws": "cross-off"
+     "sf": 0,
+     "ws": "cross"
     },
     {
      "d": "2026-12-11",
@@ -165,7 +165,7 @@
      "sd": "NW",
      "p": 11,
      "kj": 96,
-     "w": 25,
+     "w": 20,
      "wd": "E",
      "sf": 0,
      "ws": "cross"
@@ -190,7 +190,7 @@
      "p": 11,
      "kj": 94,
      "w": 20,
-     "wd": "E",
+     "wd": "ENE",
      "sf": 0,
      "ws": "cross"
     }
@@ -232,7 +232,7 @@
      "sd": "ENE",
      "p": 5,
      "kj": 27,
-     "w": 30,
+     "w": 35,
      "wd": "ENE",
      "sf": 0,
      "ws": "cross-on"
@@ -253,13 +253,13 @@
      "d": "2026-12-10",
      "t": "18:00",
      "h": 0.7,
-     "sd": "E",
+     "sd": "ENE",
      "p": 5,
-     "kj": 21,
+     "kj": 22,
      "w": 30,
      "wd": "ENE",
      "sf": 0,
-     "ws": "cross-on"
+     "ws": "on"
     },
     {
      "d": "2026-12-11",
@@ -300,10 +300,10 @@
     {
      "d": "2026-12-11",
      "t": "15:00",
-     "h": 0.4,
+     "h": 0.3,
      "sd": "ESE",
      "p": 4,
-     "kj": 5,
+     "kj": 3,
      "w": 20,
      "wd": "E",
      "sf": 0,
@@ -329,7 +329,7 @@
      "p": 4,
      "kj": 5,
      "w": 25,
-     "wd": "ENE",
+     "wd": "E",
      "sf": 0,
      "ws": "cross-on"
     },
@@ -353,7 +353,7 @@
      "p": 4,
      "kj": 5,
      "w": 20,
-     "wd": "ENE",
+     "wd": "E",
      "sf": 0,
      "ws": "cross-on"
     },
@@ -377,7 +377,7 @@
      "p": 11,
      "kj": 18,
      "w": 20,
-     "wd": "E",
+     "wd": "ENE",
      "sf": 0,
      "ws": "cross-on"
     }
@@ -431,7 +431,7 @@
      "sd": "NW",
      "p": 15,
      "kj": 623,
-     "w": 30,
+     "w": 35,
      "wd": "ENE",
      "sf": 2,
      "ws": "off"
@@ -480,7 +480,7 @@
      "p": 13,
      "kj": 494,
      "w": 20,
-     "wd": "ESE",
+     "wd": "E",
      "sf": 3,
      "ws": "off"
     },
@@ -563,8 +563,8 @@
      "sd": "NW",
      "p": 11,
      "kj": 94,
-     "w": 20,
-     "wd": "E",
+     "w": 15,
+     "wd": "ENE",
      "sf": 1,
      "ws": "off"
     }
