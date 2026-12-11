@@ -1,13 +1,13 @@
 {
  "schema": 3,
- "updatedAt": "2026-12-11T08:30:58+00:00",
- "issued": "pá 11. 12. 05:00",
- "issuedRaw": "5 am 11 Dec 2026",
+ "updatedAt": "2026-12-11T14:01:01+00:00",
+ "issued": "pá 11. 12. 11:00",
+ "issuedRaw": "11 am 11 Dec 2026",
  "source": "surf-forecast.com, předpověď po 3 h pro body Majanicho, Bajo el Medio (Rocky Point) a Playa de Esquinzo; přílivy Corralejo a Cotillo",
  "sourceUrl": "https://www.surf-forecast.com/",
  "waterTemp": 21.7,
- "note": "Pátek 11. 12.: nejlíp Playa de Esquinzo 17:12–18:22 (9/10; 1,0 m, vítr od břehu), dál Punta Blanca 17:02–18:12 (7/10). Sobota 12. 12.: nejlíp Playa de Esquinzo 11:33–18:23 (8/10; 0,7 m, vítr od břehu), dál Punta Blanca 11:53–13:13 (7/10). Neděle 13. 12.: nejlíp Playa de Esquinzo 12:13–14:53 (9/10; 0,6 m, vítr od břehu), dál Punta Blanca 12:33–17:43 (7/10). Začátečníkům nejvíc sedne Playa de Esquinzo (neděle 12:13–14:53, 9/10).",
- "noteEn": "Friday: best is Playa de Esquinzo 17:12–18:22 (9/10; 1.0 m, offshore wind), then Punta Blanca 17:02–18:12 (7/10). Saturday: best is Playa de Esquinzo 11:33–18:23 (8/10; 0.7 m, offshore wind), then Punta Blanca 11:53–13:13 (7/10). Sunday: best is Playa de Esquinzo 12:13–14:53 (9/10; 0.6 m, offshore wind), then Punta Blanca 12:33–17:43 (7/10). For beginners, Playa de Esquinzo suits best (Sunday 12:13–14:53, 9/10).",
+ "note": "Pátek 11. 12.: nejlíp Playa de Esquinzo 17:12–18:22 (9/10; 1,0 m, vítr od břehu), dál Punta Blanca 17:02–18:12 (7/10). Sobota 12. 12.: nejlíp Playa de Esquinzo 11:33–18:23 (8/10; 0,7 m, vítr od břehu), dál Punta Blanca 11:53–13:13 (7/10). Neděle 13. 12.: nejlíp Playa de Esquinzo 12:13–18:23 (9/10; 0,6 m, vítr od břehu), dál Punta Blanca 16:43–18:23 (7/10). Začátečníkům nejvíc sedne Playa de Esquinzo (neděle 12:13–18:23, 9/10).",
+ "noteEn": "Friday: best is Playa de Esquinzo 17:12–18:22 (9/10; 1.0 m, offshore wind), then Punta Blanca 17:02–18:12 (7/10). Saturday: best is Playa de Esquinzo 11:33–18:23 (8/10; 0.7 m, offshore wind), then Punta Blanca 11:53–13:13 (7/10). Sunday: best is Playa de Esquinzo 12:13–18:23 (9/10; 0.6 m, offshore wind), then Punta Blanca 16:43–18:23 (7/10). For beginners, Playa de Esquinzo suits best (Sunday 12:13–18:23, 9/10).",
  "points": {
   "majanicho": {
    "name": "Majanicho",
@@ -117,7 +117,7 @@
      "sd": "NW",
      "p": 11,
      "kj": 96,
-     "w": 20,
+     "w": 15,
      "wd": "ENE",
      "sf": 0,
      "ws": "cross"
@@ -144,7 +144,7 @@
      "w": 20,
      "wd": "ENE",
      "sf": 0,
-     "ws": "cross"
+     "ws": "cross-on"
     },
     {
      "d": "2026-12-13",
@@ -165,8 +165,8 @@
      "sd": "WNW",
      "p": 12,
      "kj": 96,
-     "w": 20,
-     "wd": "E",
+     "w": 25,
+     "wd": "ENE",
      "sf": 0,
      "ws": "cross"
     },
@@ -178,7 +178,7 @@
      "p": 12,
      "kj": 91,
      "w": 20,
-     "wd": "E",
+     "wd": "ENE",
      "sf": 0,
      "ws": "cross"
     },
@@ -228,10 +228,10 @@
     {
      "d": "2026-12-11",
      "t": "12:00",
-     "h": 0.5,
+     "h": 0.4,
      "sd": "E",
      "p": 4,
-     "kj": 8,
+     "kj": 5,
      "w": 25,
      "wd": "E",
      "sf": 0,
@@ -279,7 +279,7 @@
      "h": 0.4,
      "sd": "ENE",
      "p": 4,
-     "kj": 4,
+     "kj": 5,
      "w": 25,
      "wd": "E",
      "sf": 0,
@@ -291,7 +291,7 @@
      "h": 0.4,
      "sd": "E",
      "p": 4,
-     "kj": 4,
+     "kj": 5,
      "w": 20,
      "wd": "E",
      "sf": 0,
@@ -338,34 +338,34 @@
      "t": "09:00",
      "h": 0.3,
      "sd": "ENE",
-     "p": 3,
+     "p": 4,
      "kj": 2,
      "w": 20,
      "wd": "ENE",
      "sf": 0,
-     "ws": "on"
+     "ws": "cross-on"
     },
     {
      "d": "2026-12-13",
      "t": "12:00",
-     "h": 0.4,
+     "h": 0.3,
      "sd": "ENE",
      "p": 4,
      "kj": 4,
-     "w": 20,
-     "wd": "E",
+     "w": 25,
+     "wd": "ENE",
      "sf": 0,
      "ws": "cross-on"
     },
     {
      "d": "2026-12-13",
      "t": "15:00",
-     "h": 0.4,
-     "sd": "E",
+     "h": 0.3,
+     "sd": "ENE",
      "p": 4,
-     "kj": 4,
+     "kj": 3,
      "w": 20,
-     "wd": "E",
+     "wd": "ENE",
      "sf": 0,
      "ws": "cross-on"
     },
@@ -376,8 +376,8 @@
      "sd": "E",
      "p": 4,
      "kj": 3,
-     "w": 25,
-     "wd": "E",
+     "w": 20,
+     "wd": "ENE",
      "sf": 0,
      "ws": "cross-on"
     }
@@ -443,7 +443,7 @@
      "sd": "NW",
      "p": 13,
      "kj": 316,
-     "w": 15,
+     "w": 20,
      "wd": "E",
      "sf": 2,
      "ws": "off"
@@ -463,10 +463,10 @@
     {
      "d": "2026-12-12",
      "t": "09:00",
-     "h": 0.7,
+     "h": 0.8,
      "sd": "NW",
      "p": 11,
-     "kj": 126,
+     "kj": 147,
      "w": 20,
      "wd": "E",
      "sf": 1,
@@ -491,7 +491,7 @@
      "sd": "NW",
      "p": 11,
      "kj": 96,
-     "w": 20,
+     "w": 15,
      "wd": "ENE",
      "sf": 1,
      "ws": "off"
@@ -503,7 +503,7 @@
      "sd": "NW",
      "p": 11,
      "kj": 94,
-     "w": 15,
+     "w": 20,
      "wd": "ENE",
      "sf": 1,
      "ws": "off"
@@ -515,10 +515,10 @@
      "sd": "NW",
      "p": 12,
      "kj": 75,
-     "w": 15,
+     "w": 20,
      "wd": "ENE",
-     "sf": 1,
-     "ws": "off"
+     "sf": 0,
+     "ws": "cross-off"
     },
     {
      "d": "2026-12-13",
@@ -540,7 +540,7 @@
      "p": 12,
      "kj": 114,
      "w": 20,
-     "wd": "E",
+     "wd": "ENE",
      "sf": 1,
      "ws": "off"
     },
@@ -550,9 +550,9 @@
      "h": 0.6,
      "sd": "WNW",
      "p": 12,
-     "kj": 91,
+     "kj": 90,
      "w": 20,
-     "wd": "E",
+     "wd": "ENE",
      "sf": 1,
      "ws": "off"
     },
@@ -563,7 +563,7 @@
      "sd": "NW",
      "p": 11,
      "kj": 128,
-     "w": 25,
+     "w": 20,
      "wd": "E",
      "sf": 1,
      "ws": "off"
