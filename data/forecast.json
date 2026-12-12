@@ -1,13 +1,13 @@
 {
  "schema": 3,
- "updatedAt": "2026-12-12T08:30:46+00:00",
- "issued": "so 12. 12. 05:00",
- "issuedRaw": "5 am 12 Dec 2026",
+ "updatedAt": "2026-12-12T14:01:00+00:00",
+ "issued": "so 12. 12. 11:00",
+ "issuedRaw": "11 am 12 Dec 2026",
  "source": "surf-forecast.com, předpověď po 3 h pro body Majanicho, Bajo el Medio (Rocky Point) a Playa de Esquinzo; přílivy Corralejo a Cotillo",
  "sourceUrl": "https://www.surf-forecast.com/",
  "waterTemp": 21.5,
- "note": "Sobota 12. 12.: nejlíp Playa de Esquinzo 11:33–18:23 (8/10; 0,7 m, vítr od břehu), dál Punta Blanca 11:53–13:13 (7/10). Neděle 13. 12.: nejlíp Playa de Esquinzo 16:33–18:23 (9/10; 0,7 m, vítr od břehu). Pondělí 14. 12.: nejlíp Playa de Esquinzo 12:44–18:24 (8/10; 0,6 m, vítr od břehu), dál Punta Blanca 12:54–13:14 (6/10). Začátečníkům nejvíc sedne Playa de Esquinzo (neděle 16:33–18:23, 9/10).",
- "noteEn": "Saturday: best is Playa de Esquinzo 11:33–18:23 (8/10; 0.7 m, offshore wind), then Punta Blanca 11:53–13:13 (7/10). Sunday: best is Playa de Esquinzo 16:33–18:23 (9/10; 0.7 m, offshore wind). Monday: best is Playa de Esquinzo 12:44–18:24 (8/10; 0.6 m, offshore wind), then Punta Blanca 12:54–13:14 (6/10). For beginners, Playa de Esquinzo suits best (Sunday 16:33–18:23, 9/10).",
+ "note": "Sobota 12. 12.: nejlíp Playa de Esquinzo 11:33–18:23 (8/10; 0,7 m, vítr od břehu), dál Punta Blanca 11:53–16:13 (7/10). Neděle 13. 12.: nejlíp Playa de Esquinzo 16:33–18:23 (9/10; 0,7 m, vítr od břehu). Pondělí 14. 12.: nejlíp Playa de Esquinzo 12:44–16:24 (8/10; 0,6 m, vítr od břehu), dál Punta Blanca 16:04–18:24 (8/10). Začátečníkům nejvíc sedne Playa de Esquinzo (neděle 16:33–18:23, 9/10).",
+ "noteEn": "Saturday: best is Playa de Esquinzo 11:33–18:23 (8/10; 0.7 m, offshore wind), then Punta Blanca 11:53–16:13 (7/10). Sunday: best is Playa de Esquinzo 16:33–18:23 (9/10; 0.7 m, offshore wind). Monday: best is Playa de Esquinzo 12:44–16:24 (8/10; 0.6 m, offshore wind), then Punta Blanca 16:04–18:24 (8/10). For beginners, Playa de Esquinzo suits best (Sunday 16:33–18:23, 9/10).",
  "points": {
   "majanicho": {
    "name": "Majanicho",
@@ -58,7 +58,7 @@
      "p": 11,
      "kj": 96,
      "w": 20,
-     "wd": "ENE",
+     "wd": "E",
      "sf": 0,
      "ws": "cross"
     },
@@ -69,7 +69,7 @@
      "sd": "NW",
      "p": 11,
      "kj": 94,
-     "w": 15,
+     "w": 20,
      "wd": "ENE",
      "sf": 0,
      "ws": "cross"
@@ -120,7 +120,7 @@
      "w": 20,
      "wd": "ENE",
      "sf": 0,
-     "ws": "cross-on"
+     "ws": "cross"
     },
     {
      "d": "2026-12-13",
@@ -140,7 +140,7 @@
      "h": 0.7,
      "sd": "NW",
      "p": 11,
-     "kj": 117,
+     "kj": 119,
      "w": 25,
      "wd": "ENE",
      "sf": 0,
@@ -153,7 +153,7 @@
      "sd": "WNW",
      "p": 11,
      "kj": 76,
-     "w": 25,
+     "w": 20,
      "wd": "E",
      "sf": 0,
      "ws": "cross"
@@ -177,8 +177,8 @@
      "sd": "WNW",
      "p": 11,
      "kj": 75,
-     "w": 20,
-     "wd": "ENE",
+     "w": 15,
+     "wd": "E",
      "sf": 0,
      "ws": "cross"
     },
@@ -190,9 +190,9 @@
      "p": 11,
      "kj": 75,
      "w": 20,
-     "wd": "ENE",
+     "wd": "SE",
      "sf": 0,
-     "ws": "cross"
+     "ws": "cross-off"
     }
    ]
   },
@@ -241,9 +241,9 @@
      "d": "2026-12-12",
      "t": "15:00",
      "h": 0.3,
-     "sd": "E",
+     "sd": "ENE",
      "p": 4,
-     "kj": 2,
+     "kj": 3,
      "w": 20,
      "wd": "E",
      "sf": 0,
@@ -278,7 +278,7 @@
      "t": "09:00",
      "h": 0.3,
      "sd": "ENE",
-     "p": 4,
+     "p": 3,
      "kj": 2,
      "w": 20,
      "wd": "NE",
@@ -291,30 +291,30 @@
      "h": 0.3,
      "sd": "ENE",
      "p": 4,
-     "kj": 4,
+     "kj": 2,
      "w": 20,
      "wd": "ENE",
      "sf": 0,
-     "ws": "on"
+     "ws": "cross-on"
     },
     {
      "d": "2026-12-13",
      "t": "15:00",
-     "h": 0.1,
-     "sd": "NW",
-     "p": 9,
+     "h": 0.3,
+     "sd": "ENE",
+     "p": 4,
      "kj": 3,
      "w": 20,
      "wd": "ENE",
      "sf": 0,
-     "ws": "on"
+     "ws": "cross-on"
     },
     {
      "d": "2026-12-13",
      "t": "18:00",
-     "h": 0.1,
-     "sd": "NW",
-     "p": 9,
+     "h": 0.3,
+     "sd": "ENE",
+     "p": 4,
      "kj": 3,
      "w": 20,
      "wd": "ENE",
@@ -340,8 +340,8 @@
      "sd": "N",
      "p": 13,
      "kj": 14,
-     "w": 25,
-     "wd": "E",
+     "w": 20,
+     "wd": "ENE",
      "sf": 0,
      "ws": "cross-on"
     },
@@ -352,7 +352,7 @@
      "sd": "N",
      "p": 13,
      "kj": 14,
-     "w": 15,
+     "w": 20,
      "wd": "E",
      "sf": 0,
      "ws": "cross-on"
@@ -364,8 +364,8 @@
      "sd": "N",
      "p": 13,
      "kj": 13,
-     "w": 20,
-     "wd": "ENE",
+     "w": 15,
+     "wd": "E",
      "sf": 0,
      "ws": "cross-on"
     },
@@ -376,10 +376,10 @@
      "sd": "N",
      "p": 13,
      "kj": 13,
-     "w": 20,
-     "wd": "ENE",
+     "w": 15,
+     "wd": "SE",
      "sf": 0,
-     "ws": "cross-on"
+     "ws": "cross"
     }
    ]
   },
@@ -403,10 +403,10 @@
     {
      "d": "2026-12-12",
      "t": "09:00",
-     "h": 0.7,
+     "h": 0.8,
      "sd": "NW",
      "p": 11,
-     "kj": 126,
+     "kj": 147,
      "w": 20,
      "wd": "E",
      "sf": 1,
@@ -431,8 +431,8 @@
      "sd": "NW",
      "p": 11,
      "kj": 96,
-     "w": 15,
-     "wd": "ENE",
+     "w": 20,
+     "wd": "E",
      "sf": 1,
      "ws": "off"
     },
@@ -467,7 +467,7 @@
      "sd": "NW",
      "p": 12,
      "kj": 73,
-     "w": 15,
+     "w": 20,
      "wd": "ENE",
      "sf": 0,
      "ws": "cross-off"
@@ -539,7 +539,7 @@
      "sd": "NW",
      "p": 11,
      "kj": 90,
-     "w": 15,
+     "w": 20,
      "wd": "E",
      "sf": 1,
      "ws": "off"
@@ -552,7 +552,7 @@
      "p": 11,
      "kj": 90,
      "w": 15,
-     "wd": "ENE",
+     "wd": "E",
      "sf": 1,
      "ws": "off"
     },
@@ -560,13 +560,13 @@
      "d": "2026-12-14",
      "t": "18:00",
      "h": 0.6,
-     "sd": "NW",
+     "sd": "WNW",
      "p": 11,
-     "kj": 90,
-     "w": 20,
-     "wd": "ENE",
-     "sf": 1,
-     "ws": "off"
+     "kj": 80,
+     "w": 15,
+     "wd": "SE",
+     "sf": 0,
+     "ws": "cross-off"
     }
    ]
   }
