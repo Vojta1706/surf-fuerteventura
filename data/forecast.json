@@ -1,13 +1,13 @@
 {
  "schema": 3,
- "updatedAt": "2026-12-30T08:30:36+00:00",
- "issued": "st 30. 12. 05:00",
- "issuedRaw": "5 am 30 Dec 2026",
+ "updatedAt": "2026-12-30T14:00:42+00:00",
+ "issued": "st 30. 12. 11:00",
+ "issuedRaw": "11 am 30 Dec 2026",
  "source": "surf-forecast.com, předpověď po 3 h pro body Majanicho, Bajo el Medio (Rocky Point) a Playa de Esquinzo; přílivy Corralejo a Cotillo",
  "sourceUrl": "https://www.surf-forecast.com/",
  "waterTemp": 20.6,
- "note": "Středa 30. 12.: nejlíp Playa de Esquinzo 08:22–09:42 (9/10; 1,0 m, boční vítr od břehu), dál Majanicho 15:02–16:52 (8/10). Čtvrtek 31. 12.: nejlíp Playa de Esquinzo 07:22–10:22 (7/10; 0,5 m, bezvětří), dál Punta Blanca 07:22–09:32 (7/10). Pátek 1. 1.: slabé, nejvýš Dunas 07:22–18:32 (1/10; 0,6 m, vítr ke břehu). Začátečníkům nejvíc sedne Playa de Esquinzo (čtvrtek 07:22–10:22, 10/10).",
- "noteEn": "Wednesday: best is Playa de Esquinzo 08:22–09:42 (9/10; 1.0 m, cross-offshore wind), then Majanicho 15:02–16:52 (8/10). Thursday: best is Playa de Esquinzo 07:22–10:22 (7/10; 0.5 m, glassy), then Punta Blanca 07:22–09:32 (7/10). Friday: weak, at best Dunas 07:22–18:32 (1/10; 0.6 m, onshore wind). For beginners, Playa de Esquinzo suits best (Thursday 07:22–10:22, 10/10).",
+ "note": "Středa 30. 12.: nejlíp Playa de Esquinzo 15:32–18:32 (8/10; 0,7 m, boční vítr), dál Majanicho 14:52–18:32 (6/10). Čtvrtek 31. 12.: nejlíp Playa de Esquinzo 09:22–10:12 (10/10; 0,6 m, vítr od břehu), dál Punta Blanca 07:22–10:02 (7/10). Pátek 1. 1.: slabé, nejvýš Dunas 07:22–18:32 (1/10; 0,6 m, vítr ke břehu). Začátečníkům nejvíc sedne Playa de Esquinzo (čtvrtek 07:22–10:02, 10/10).",
+ "noteEn": "Wednesday: best is Playa de Esquinzo 15:32–18:32 (8/10; 0.7 m, cross-shore wind), then Majanicho 14:52–18:32 (6/10). Thursday: best is Playa de Esquinzo 09:22–10:12 (10/10; 0.6 m, offshore wind), then Punta Blanca 07:22–10:02 (7/10). Friday: weak, at best Dunas 07:22–18:32 (1/10; 0.6 m, onshore wind). For beginners, Playa de Esquinzo suits best (Thursday 07:22–10:02, 10/10).",
  "points": {
   "majanicho": {
    "name": "Majanicho",
@@ -34,18 +34,18 @@
      "p": 12,
      "kj": 444,
      "w": 5,
-     "wd": "NNE",
+     "wd": "NE",
      "sf": 2,
      "ws": "cross-on"
     },
     {
      "d": "2026-12-30",
      "t": "12:00",
-     "h": 1.1,
+     "h": 1.2,
      "sd": "NNW",
      "p": 12,
-     "kj": 355,
-     "w": 10,
+     "kj": 374,
+     "w": 5,
      "wd": "NNE",
      "sf": 1,
      "ws": "on"
@@ -57,10 +57,10 @@
      "sd": "NNW",
      "p": 11,
      "kj": 273,
-     "w": 0,
-     "wd": "NE",
-     "sf": 2,
-     "ws": "glassy"
+     "w": 10,
+     "wd": "NNW",
+     "sf": 1,
+     "ws": "on"
     },
     {
      "d": "2026-12-30",
@@ -71,7 +71,7 @@
      "kj": 210,
      "w": 10,
      "wd": "NNW",
-     "sf": 0,
+     "sf": 1,
      "ws": "on"
     },
     {
@@ -83,8 +83,8 @@
      "kj": 123,
      "w": 5,
      "wd": "ENE",
-     "sf": 2,
-     "ws": "glassy"
+     "sf": 1,
+     "ws": "cross-on"
     },
     {
      "d": "2026-12-31",
@@ -94,7 +94,7 @@
      "p": 15,
      "kj": 121,
      "w": 10,
-     "wd": "E",
+     "wd": "ENE",
      "sf": 1,
      "ws": "cross"
     },
@@ -113,22 +113,22 @@
     {
      "d": "2026-12-31",
      "t": "15:00",
-     "h": 0.6,
+     "h": 0.9,
      "sd": "NNW",
-     "p": 13,
-     "kj": 120,
-     "w": 20,
-     "wd": "NE",
+     "p": 9,
+     "kj": 123,
+     "w": 25,
+     "wd": "NNE",
      "sf": 0,
      "ws": "cross-on"
     },
     {
      "d": "2026-12-31",
      "t": "18:00",
-     "h": 1.2,
+     "h": 1.1,
      "sd": "NNW",
      "p": 8,
-     "kj": 212,
+     "kj": 184,
      "w": 30,
      "wd": "NE",
      "sf": 0,
@@ -152,7 +152,7 @@
      "h": 1.6,
      "sd": "NNW",
      "p": 17,
-     "kj": 1560,
+     "kj": 1596,
      "w": 35,
      "wd": "NE",
      "sf": 0,
@@ -161,11 +161,11 @@
     {
      "d": "2027-01-01",
      "t": "12:00",
-     "h": 2,
+     "h": 2.1,
      "sd": "NNW",
      "p": 17,
-     "kj": 2239,
-     "w": 40,
+     "kj": 2494,
+     "w": 35,
      "wd": "NE",
      "sf": 0,
      "ws": "cross-on"
@@ -176,7 +176,7 @@
      "h": 2.4,
      "sd": "NNW",
      "p": 16,
-     "kj": 3016,
+     "kj": 2980,
      "w": 40,
      "wd": "NE",
      "sf": 0,
@@ -244,10 +244,10 @@
      "sd": "NW",
      "p": 11,
      "kj": 33,
-     "w": 0,
-     "wd": "N",
+     "w": 5,
+     "wd": "NNW",
      "sf": 0,
-     "ws": "glassy"
+     "ws": "cross"
     },
     {
      "d": "2026-12-30",
@@ -271,7 +271,7 @@
      "w": 5,
      "wd": "ENE",
      "sf": 0,
-     "ws": "cross-on"
+     "ws": "on"
     },
     {
      "d": "2026-12-31",
@@ -283,7 +283,7 @@
      "w": 10,
      "wd": "ENE",
      "sf": 0,
-     "ws": "cross-on"
+     "ws": "on"
     },
     {
      "d": "2026-12-31",
@@ -329,7 +329,7 @@
      "p": 6,
      "kj": 59,
      "w": 40,
-     "wd": "NNE",
+     "wd": "NE",
      "sf": 0,
      "ws": "on"
     },
@@ -348,10 +348,10 @@
     {
      "d": "2027-01-01",
      "t": "12:00",
-     "h": 1,
-     "sd": "NE",
-     "p": 8,
-     "kj": 122,
+     "h": 0.5,
+     "sd": "NNW",
+     "p": 17,
+     "kj": 159,
      "w": 35,
      "wd": "NE",
      "sf": 0,
@@ -431,8 +431,8 @@
      "sd": "NNW",
      "p": 11,
      "kj": 197,
-     "w": 5,
-     "wd": "N",
+     "w": 10,
+     "wd": "NNW",
      "sf": 1,
      "ws": "cross"
     },
@@ -443,7 +443,7 @@
      "sd": "WNW",
      "p": 14,
      "kj": 133,
-     "w": 15,
+     "w": 10,
      "wd": "NNW",
      "sf": 1,
      "ws": "cross"
@@ -458,7 +458,7 @@
      "w": 5,
      "wd": "ENE",
      "sf": 2,
-     "ws": "glassy"
+     "ws": "off"
     },
     {
      "d": "2026-12-31",
@@ -468,17 +468,17 @@
      "p": 14,
      "kj": 120,
      "w": 10,
-     "wd": "E",
+     "wd": "ENE",
      "sf": 2,
      "ws": "off"
     },
     {
      "d": "2026-12-31",
      "t": "12:00",
-     "h": 0.5,
-     "sd": "NNW",
-     "p": 14,
-     "kj": 105,
+     "h": 0.9,
+     "sd": "N",
+     "p": 8,
+     "kj": 113,
      "w": 15,
      "wd": "NE",
      "sf": 1,
@@ -488,10 +488,10 @@
      "d": "2026-12-31",
      "t": "15:00",
      "h": 1,
-     "sd": "NNW",
+     "sd": "N",
      "p": 9,
      "kj": 162,
-     "w": 20,
+     "w": 25,
      "wd": "NNE",
      "sf": 1,
      "ws": "cross-off"
@@ -499,10 +499,10 @@
     {
      "d": "2026-12-31",
      "t": "18:00",
-     "h": 1.4,
-     "sd": "N",
+     "h": 1.2,
+     "sd": "NNW",
      "p": 8,
-     "kj": 270,
+     "kj": 212,
      "w": 25,
      "wd": "NE",
      "sf": 0,
@@ -523,10 +523,10 @@
     {
      "d": "2027-01-01",
      "t": "09:00",
-     "h": 1.6,
+     "h": 1.7,
      "sd": "NNW",
      "p": 17,
-     "kj": 1578,
+     "kj": 1811,
      "w": 30,
      "wd": "NE",
      "sf": 2,
@@ -535,13 +535,13 @@
     {
      "d": "2027-01-01",
      "t": "12:00",
-     "h": 2.1,
+     "h": 2.2,
      "sd": "NNW",
      "p": 17,
-     "kj": 2465,
+     "kj": 2735,
      "w": 35,
      "wd": "NE",
-     "sf": 1,
+     "sf": 3,
      "ws": "cross-off"
     },
     {
@@ -551,7 +551,7 @@
      "sd": "NNW",
      "p": 16,
      "kj": 3228,
-     "w": 40,
+     "w": 35,
      "wd": "NE",
      "sf": 2,
      "ws": "cross-off"
